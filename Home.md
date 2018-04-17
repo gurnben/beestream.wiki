@@ -1,5 +1,5 @@
 # About
-Beestream is a specialized web application written in Javascript and Typescript using the MEAN web stack.  This application was built to stream videos stored in H.264 format collected by the BeeMon project.  The site can be found on Appalachian State University's [Computer Science Department Page](cs.appstate.edu/bee).  The project consists of 3 pages: a landing page, an archive page, and a streaming page.  
+Beestream is a specialized web application written in Javascript and Typescript using the MEAN web stack.  This application was built to stream videos stored in H.264 format collected by the BeeMon project.  The site can be found on Appalachian State University's [Computer Science Department Page](https://compsci.appstate.edu/bee).  The project consists of 3 pages: a landing page, an archive page, and a streaming page.  
 
 ## Landing
 The landing page is intended to tell the reader about the project and overview the other pages and their functions.  
