@@ -20,7 +20,7 @@ This Wiki is for you.  If you're here you're probably part of the Beemon team.  
 
 * *Installation and Troubleshooting*: This page attempts to give an in-dept installation guide along with some general troubleshooting trips and useful links.  MEAN applications can be a pain if the environment isn't correctly configured, so this will hopefully help!
 
-* *Setup*: This page attempts to walk you through the configuration of Beestream to run on environments that differ from the development environment.  It will also cover *development* and *production* mode changes.  
+* *Setting up and Configuring Beestream*: This page attempts to walk you through the configuration of Beestream to run on environments that differ from the development environment.  It will also cover *development* and *production* mode changes.  
 
 * *Starting Beestream*: This page will cover the process of starting the Beestream server.
 
