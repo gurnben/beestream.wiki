@@ -22,7 +22,7 @@ This Wiki is for you.  If you're here you're probably part of the Beemon team.  
 
 * *Setting up and Configuring Beestream*: This page attempts to walk you through the configuration of Beestream to run on environments that differ from the development environment.  It will also cover *development* and *production* mode changes.  
 
-* *Starting Beestream*: This page will cover the process of starting the Beestream server.
+* *Running Beestream*: This page will cover the process of starting the Beestream server.
 
 * *Troubleshooting Beestream*: This page will cover the various common issues encountered that cause Beestream to fail on startup.  
 
