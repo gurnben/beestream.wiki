@@ -10,7 +10,7 @@ The archive is intended to offer the user access to all archived bee videos that
 ## Stream
 The streaming page functions similarly to the archive page, but it only allows the user to stream the newest file from today for any available hive.  The hive must have a folder for today in order to stream it.  
 
-#How to Use this Wiki
+# How to Use this Wiki
 
 ## For Users
 The user of the site need not be here!  If something is wrong with the site, contact us!  __Contact info coming soon__
@@ -30,4 +30,4 @@ This Wiki is for you.  If you're here you're probably part of the Beemon team.  
 
 # Conclusion
 
-![That's all!](http://gph.is/1PMWhTz)
+![That's all!](https://media.giphy.com/media/xT0GqCd3OEQdXNdIME/giphy.gif)
