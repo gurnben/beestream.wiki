@@ -27,11 +27,11 @@ Find or create the directory where you want to store beestream.  From inside tha
 git clone https://github.com/gurnben/beestream.git
 ```
 Beestream should now download.  
-## Installing Dependencies
+## 4. Installing Dependencies
 Change your working directory to the `beestream` folder you cloned in step 3.  From within the `beestream` folder execute the following command:
 ```
 npm install
 ```
 This will take a little while, we have quite a few packages to install.  Once it has completed, you've successfully installed all dependencies!
-## Next Steps
+## 5. Next Step
 Now that Beestream has been installed, you probably want to take a look at the page [Setting up and Configuring Beestream](https://github.com/gurnben/beestream/wiki/Setting-up-and-Configuring-Beestream).  This page will walk you through the configurations you need to make before you start Beestream for the first time.  
