@@ -18,5 +18,12 @@ If you want to run the site in production mode, you need to uncomment line 11 in
 //enableProdMode(); //TODO: Uncomment to enable production mode.
 ```
 
-## 4. Next Steps
+## 4. Changing the Server Ports
+If you want to run BeeStream somewhere other than localhost:3000, you're going to need to change the port!  To change the server port to run Express on, change the following line in `server.js`
+```
+app.listen(<PORT>);
+```
+and change the port value to the desired port.  Keep in mind, the code may have 3000 in by default.  Just change it to the port you want and you should be good to go!
+
+## 5. Next Steps
 You should have completed all of the necessary configurations to get the site up and running.  If you're going through the setup process, you should go ahead to [Running Beestream](https://github.com/gurnben/beestream/wiki/Running-Beestream).  
