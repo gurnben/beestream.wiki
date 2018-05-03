@@ -18,15 +18,15 @@ The user of the site need not be here!  If something is wrong with the site, con
 ## For Developers
 This Wiki is for you.  If you're here you're probably part of the Beemon team.  Welcome, below you will find an overview of the pages in this wiki and a quick overview of what they contain!
 
-* *Installation and Troubleshooting*: This page attempts to give an in-dept installation guide along with some general troubleshooting trips and useful links.  MEAN applications can be a pain if the environment isn't correctly configured, so this will hopefully help!
+* [Installation and Troubleshooting](https://github.com/gurnben/beestream/wiki/Installation-and-Troubleshooting): This page attempts to give an in-dept installation guide along with some general troubleshooting trips and useful links.  MEAN applications can be a pain if the environment isn't correctly configured, so this will hopefully help!
 
-* *Setting up and Configuring Beestream*: This page attempts to walk you through the configuration of Beestream to run on environments that differ from the development environment.  It will also cover *development* and *production* mode changes.  
+* [Setting up and Configuring Beestream](https://github.com/gurnben/beestream/wiki/Setting-up-and-Configuring-Beestream): This page attempts to walk you through the configuration of Beestream to run on environments that differ from the development environment.  It will also cover *development* and *production* mode changes.  
 
-* *Running Beestream*: This page will cover the process of starting the Beestream server.
+* [Running Beestream](https://github.com/gurnben/beestream/wiki/Running-Beestream): This page will cover the process of starting the Beestream server.
 
-* *Troubleshooting Beestream*: This page will cover the various common issues encountered that cause Beestream to fail on startup.  
+* [Troubleshooting Beestream](https://github.com/gurnben/beestream/wiki/Troubleshooting-Beestream): This page will cover the various common issues encountered that cause Beestream to fail on startup.  
 
-* *Project Structure and Working on Beestream*: This page hopes to give you a fairly in-depth overview of the project and inform you on how to extend, modify, update, and otherwise interact with the project on the code level.  *Read this is you are taking over the project, extending it, etc.*
+* [Project Structure and Working on Beestream](https://github.com/gurnben/beestream/wiki/Project-Structure-and-Working-on-Beestream): This page hopes to give you a fairly in-depth overview of the project and inform you on how to extend, modify, update, and otherwise interact with the project on the code level.  *Read this is you are taking over the project, extending it, etc.*
 
 # Conclusion
 
