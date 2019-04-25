@@ -1,6 +1,6 @@
 # First Time Setup and Configurations
-## 1. Changing the Video Source Path, the Available Hives, and the Database
-You need to edit the `config/env/production.js` and the `config/env/development.js` files.  You need to change the MongoDB path in db, the avaliableHives list, and the videoPath.  These configure the MongoDB database to use, the hives/folders available to view, and the path to the video source folder.  
+## 1. Changing the Video Source Path, the Available Datasets, and the Database
+You need to edit the `config/env/production.js` and the `config/env/development.js` files.  You need to change the MongoDB path in db, the availableDatasets list, and the videoPath.  These configure the MongoDB database to use, the analyses datasets and data channels available to view, and the path to the video source folder.  
 
 ## 2. Enabling Production Mode
 If you want to run the site in production mode, you need to uncomment line 11 in `beestream/public/bootstrap.ts`:
