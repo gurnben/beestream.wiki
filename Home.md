@@ -24,8 +24,6 @@ This Wiki is for you.  If you're here you're probably part of the Beemon team.  
 
 * [Running Beestream](https://github.com/gurnben/beestream/wiki/Running-Beestream): This page will cover the process of starting the Beestream webserver.
 
-* [Troubleshooting Beestream](https://github.com/gurnben/beestream/wiki/Troubleshooting-Beestream): This page will cover the various common issues encountered that cause Beestream to fail on startup.  
-
 * [Project Structure and Working on Beestream](https://github.com/gurnben/beestream/wiki/Project-Structure-and-Working-on-Beestream): This page hopes to give you a fairly in-depth overview of the project and inform you on how to extend, modify, update, and otherwise interact with the project on the code level.  *Read this is you are taking over the project, extending it, etc.*
 
 # Conclusion
