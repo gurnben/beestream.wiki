@@ -17,13 +17,13 @@ NPM is typically installed when you install NodeJS.  This means that NPM is like
 ```
 npm -v
 ```
-and it should return something similar to `5.6.0`.  
+and it should return something similar to `6.5.0`.  
 
 If you need any more details on NPM, I suggest checking out NPM's [install page](https://www.npmjs.com/get-npm) and their [website](https://www.npmjs.com/).  
 ## 3. Downloading Beestream
 Find or create the directory where you want to store beestream.  From inside that directory, issue the following command:
 ```
-git clone https://github.com/gurnben/beestream.git
+git clone <beestream git repo link>
 ```
 Beestream should now download.  
 ## 4. Installing Dependencies
