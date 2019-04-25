@@ -3,8 +3,7 @@ This web app has been built and tested on a Linux environment.  You're going to 
 ## 1. Installing NodeJS
 To install NodeJS 9 on Ubuntu and Debian based Linux distributions:
 ```
-curl -sL https://deb.nodesource.com/setup_9.x | sudo -E bash -
-sudo apt-get install -y nodejs
+sudo apt install nodejs
 ```
 To install on other distributions, follow the appropriate instructions on [this page](https://nodejs.org/en/download/package-manager/).
 
